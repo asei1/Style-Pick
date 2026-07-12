@@ -1,0 +1,6 @@
+{
+  "name": "오늘의 옷차림",
+  "description": "사용자의 실시간 위치, 성별, 나이대에 맞춰 오늘의 기온과 기상 조건에 어울리는 최적의 스타일을 AI로 추천받고, 자신만의 코디를 기록하며 나만의 옷장을 관리할 수 있는 맞춤형 패션 코디 앱입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
