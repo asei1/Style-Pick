@@ -24,11 +24,11 @@ View your app in AI Studio: https://ai.studio/apps/f967d5b5-c73a-4d3e-871a-0aa34
 1. 나이, 연령대, 스타일 작성
 <img width="285" height="600" alt="Image" src="https://github.com/user-attachments/assets/273ac98a-7604-4ede-8eaa-0e916b2a75da" />
 
-2. 스타일 찾기
+2. 코디 찾기
 <img width="285" height="600" alt="Image" src="https://github.com/user-attachments/assets/4fe88c2b-eee9-405f-abb5-d2eae771d8b6" />
 
-3. 스타일 추천
+3. 코디 추천
 <img width="285" height="600" alt="Image" src="https://github.com/user-attachments/assets/e214a394-ed06-4d63-bc0b-62ac9695ccf8" />
 
-4. 나의 옷장
+4. 스타일 보관소(현재 소유중인 옷 등록)
 <img width="285" height="600" alt="Image" src="https://github.com/user-attachments/assets/4ebe3e9b-8228-4c53-8dc5-469ec1b17657" />
