@@ -21,7 +21,7 @@ View your app in AI Studio: https://ai.studio/apps/f967d5b5-c73a-4d3e-871a-0aa34
 6. Run the app on an emulator or physical device
 
 ## 앱 구성도
-1. 나이, 연령대, 스타일 작성
+1. 나이, 연령대 작성
 <img width="285" height="600" alt="Image" src="https://github.com/user-attachments/assets/273ac98a-7604-4ede-8eaa-0e916b2a75da" />
 
 2. 코디 찾기
